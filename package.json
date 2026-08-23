@@ -1,0 +1,10 @@
+{
+  "name": "json-flatten",
+  "version": "1.0.0",
+  "description": "Flatten and unflatten nested JSON objects with dot notation keys",
+  "type": "module",
+  "bin": { "json-flatten": "./json_flatten.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["json", "flatten", "unflatten", "cli"],
+  "license": "MIT"
+}
